@@ -17,6 +17,7 @@ This document is for notes that come up during class. It's also an easy way to s
 - Groovy API: http://groovy-lang.org/api.html
 - Groovy JDK: http://groovy-lang.org/gdk.html
 - Java 8 doc: https://docs.oracle.com/javase/8/docs/api/
+- Java 11 doc: https://docs.oracle.com/en/java/javase/11/docs/api/index.html 
 
 Non-Java languages on the JVM:
 
