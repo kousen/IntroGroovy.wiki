@@ -19,6 +19,9 @@ This document is for notes that come up during class. It's also an easy way to s
 - Java 8 doc: https://docs.oracle.com/javase/8/docs/api/
 - Java 11 doc: https://docs.oracle.com/en/java/javase/11/docs/api/index.html 
 
+Groovy plugin for Eclipse:
+https://github.com/groovy/groovy-eclipse/wiki#releases
+
 Non-Java languages on the JVM:
 
 - Groovy, www.groovy-lang.org 
