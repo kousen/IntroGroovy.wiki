@@ -12,6 +12,7 @@ This document is for notes that come up during class. It's also an easy way to s
 
 - Repository: https://github.com/kousen/IntroGroovy
 - Groovy Home Page: http://groovy-lang.org/
+- HTML materials: http://www.kousenit.com/groovy/
 
 - Groovy API: http://groovy-lang.org/api.html
 - Groovy JDK: http://groovy-lang.org/gdk.html

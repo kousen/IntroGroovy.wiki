@@ -1,0 +1,45 @@
+:source-highlighter: highlightjs
+
+== Code examples
+
+.Astro Example
+
+[source,groovy]
+----
+import groovy.json.*
+
+String jsonTxt = 'http://api.open-notify.org/astros.json'.toURL().text
+
+println JsonOutput.prettyPrint(jsonTxt)
+
+JsonSlurper slurper = new JsonSlurper()
+def json = slurper.parseText(jsonTxt)
+println "There are ${json.number} people in space at the moment"
+println json.people[0]
+----
+
+.Person POGO
+[source,groovy]
+----
+import java.time.*
+import groovy.transform.*
+
+@Canonical
+class Person {
+    String first
+    String last
+    LocalDate dob
+}
+
+Person p1 = new Person(first: 'Patrick',
+    last: 'Kennedy', dob: LocalDate.of(1989, Month.OCTOBER, 7))
+Person p2 = new Person(first: 'Patrick',
+    last: 'Kennedy', dob: LocalDate.of(1989, Month.OCTOBER, 7))
+Person p3 = new Person('Patrick','Kennedy',LocalDate.of(1989, Month.OCTOBER, 7))
+    
+println p1.toString()
+println p1 == p3
+println p1.hashCode() == p2.hashCode()
+println p1.is(p2)
+----
+
