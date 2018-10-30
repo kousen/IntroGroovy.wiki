@@ -18,6 +18,16 @@ println "There are ${json.number} people in space at the moment"
 println json.people[0]
 ----
 
+.ISS location
+[source,groovy]
+----
+import groovy.json.*
+
+def result = new JsonSlurper().parse('http://api.open-notify.org/iss-now.json'.toURL())
+def pos = result.iss_position
+println "(${pos.latitude},${pos.longitude})"
+----
+
 .Person POGO
 [source,groovy]
 ----
