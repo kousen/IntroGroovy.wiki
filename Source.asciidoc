@@ -28,6 +28,20 @@ def pos = result.iss_position
 println "(${pos.latitude},${pos.longitude})"
 ----
 
+.Palindrome checker
+[source,groovy]
+----
+boolean isPal(String s) {
+    String test = s.toLowerCase().replaceAll(/[\W_]/, '')  // \w == a-zA-Z_; \W opposite
+    test == test.reverse()
+}
+
+assert isPal('racecar')
+assert isPal("Madam, in Eden, I'm Adam")
+assert !isPal('this is NOT a palindrome')
+assert isPal('A Santa pets rats, as Pat taps a star step at NASA')
+----
+
 .Person POGO
 [source,groovy]
 ----
