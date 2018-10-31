@@ -42,6 +42,36 @@ assert !isPal('this is NOT a palindrome')
 assert isPal('A Santa pets rats, as Pat taps a star step at NASA')
 ----
 
+.Range examples
+[source,groovy]
+----
+import java.time.*
+
+def range = -2.5..3.6
+println "${range.from} up to ${range.to}"
+
+range.step(2, { x -> println x }) // Speaking Groovy with a Java accent
+range.step(2) { x -> println x }  // If last arg is a closure, write it after the ()
+range.step 2, { x -> println x }  // Omit optional parens (looks funny)
+
+//range.each { println it } // single-arg closure using default variable
+
+def values = range.step(2)
+println values
+println values.class.name
+// println values.from
+
+LocalDate now = LocalDate.now()
+LocalDate then = now + 3
+(now..then).each { println it }
+
+void sayHello(String s) { println "Hello, $s!" }
+
+['Fred', 'Barney', 'Wilma', 'Betty'].forEach(System.out.&println) // method reference
+  // .each { println it }             // Groovy with a closure
+  // .forEach(name -> println(name))  // Java 8+ lambda expression
+----
+
 .Person POGO
 [source,groovy]
 ----
