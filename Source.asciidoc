@@ -72,6 +72,37 @@ void sayHello(String s) { println "Hello, $s!" }
   // .forEach(name -> println(name))  // Java 8+ lambda expression
 ----
 
+.Parallel and Sequential Streams
+[source,groovy]
+----
+def nums = [3, 1, 4, 1, 5, 9, 2, 6, 5]
+int sumG = nums.collect { it * 2 }       // double the numbers
+               .findAll { it % 3 == 0 }  // filter by numbers evenly divisible by 3
+               .sum()                    // add them up
+    
+int sumJ = nums.stream() // sequential stream (default)
+               .mapToInt { println "${Thread.currentThread().name} processing $it"; it * 2 }
+               .filter { it % 3 == 0 }
+               .sum()
+
+assert sumG == sumJ
+
+nums.multiply(2).sum()
+println((nums * 2).sum())
+println( nums.collect { it * 2 }.sum() )
+println( nums*.multiply(2).sum() )
+
+int total = 0  // local variable (shared mutable state)
+nums.each { total += it * 2 } // modify local var inside closure (illegal in Java)
+println total
+
+sumJ = nums.parallelStream()
+           .mapToInt { n ->
+               println "${Thread.currentThread().name} processing $n"
+               n * 2 
+           }.sum()
+----
+
 .Person POGO
 [source,groovy]
 ----
