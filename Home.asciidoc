@@ -6,14 +6,15 @@ Safari Books Online, https://www.safaribooksonline.com/
 
 Ken Kousen +
 ken.kousen@kousenit.com +
-https://twitter.com/kenkousen[@kenkousen]
+https://twitter.com/kenkousen[@kenkousen] +
+https://kenkousen.substack.com[newsletter]
 
 This document is for notes that come up during class. It's also an easy way to share code and other materials.
 
-- Repository: https://github.com/kousen/IntroGroovy
-- Groovy Home Page: http://groovy-lang.org/
+- GitHub Repository: https://github.com/kousen/IntroGroovy
 - HTML materials: http://www.kousenit.com/groovy/
 
+- Groovy Home Page: http://groovy-lang.org/
 - Groovy API: http://groovy-lang.org/api.html
 - Groovy JDK: http://groovy-lang.org/gdk.html
 - Java 8 doc: https://docs.oracle.com/javase/8/docs/api/
@@ -34,18 +35,18 @@ Groovy is a compiled language, even though we will write some "scripts"
 Groovy Slack channel:
 http://groovycommunity.com/
 
-All we need for setup is a Java SDK (JDK) version 1.7 or 1.8
+All we need for setup is a Java SDK (JDK) version 1.8 or above
 and a Groovy installation
 
 Version number summary:
 
-- Current release version in the 2.4.* line is 2.4.15
-- Current stable version is 2.5.3
-- Next major version will be 3.0 (currently in alpha)
+- Current stable version in the 3.0 line is 3.0.4
+- Current stable version in the 2.5 line is 2.5.12
 
- *	Significant compiler redesign → Parrot Parser, support all Java 8 syntax
- *	Will require Java SE8 as the minimum Java version
-For those who can't upgrade to Java SE8, the team is going to backport as many features of Groovy 3 as possible (details still being debated), and call it Groovy 2.6
+Groovy 3:
+
+ * Significant compiler redesign → Parrot Parser, support all Java 8 syntax
+ * Requires Java 8 as the minimum Java version
 
 === Import GitHub repository into IDE
 
